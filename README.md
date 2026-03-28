@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Sayee Waje
 
-## 🚀 Frontend Developer | AI/ML Explorer | Problem Solver
+## 🚀 Frontend Developer | Cloud Explorer | Problem Solver
 
 I am a passionate Computer Engineering student who enjoys building scalable and user-friendly web applications. I love working on real-world projects, hackathons, and exploring new technologies like AI, Cloud, and Firebase.
 
